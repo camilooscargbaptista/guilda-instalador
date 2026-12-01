@@ -3,6 +3,10 @@
 Instala o kit da **Guilda** (Arkolabs) numa **versão fixa**, conferindo o **SHA-256** do pacote antes de abrir.
 Este repositório tem só o instalador — nenhum código do kit.
 
+**Versão mais recente: 2.9.6.** Use sempre a mais recente, a menos que o seu time tenha fixado outra.
+
+*English version: [README.en.md](README.en.md).*
+
 **Licença do kit:** Copyright (c) 2026 Arkolabs. Todos os direitos reservados. Uso permitido conforme os termos de assinatura da Guilda. O texto está no `LICENSE` do pacote.
 
 ## Antes: o acesso ao kit
@@ -23,7 +27,7 @@ Sem esse acesso, o instalador para com um erro claro e não instala nada.
 curl -fsSLO https://install.arkolabs.ia.br/instalar.sh     # ou baixe da release deste repositório
 curl -fsSLO https://install.arkolabs.ia.br/SHA256SUMS
 sha256sum -c SHA256SUMS --ignore-missing                   # no Mac: shasum -a 256 -c SHA256SUMS --ignore-missing
-bash instalar.sh --versao 2.5.1
+bash instalar.sh --versao 2.9.6
 ```
 
 ## Windows (PowerShell)
@@ -32,7 +36,7 @@ bash instalar.sh --versao 2.5.1
 Invoke-WebRequest https://install.arkolabs.ia.br/windows -OutFile instalar.ps1
 Invoke-WebRequest https://install.arkolabs.ia.br/SHA256SUMS -OutFile SHA256SUMS
 (Get-FileHash instalar.ps1 -Algorithm SHA256).Hash          # compare com a linha do instalar.ps1 no SHA256SUMS
-powershell -ExecutionPolicy Bypass -File instalar.ps1 -Versao 2.5.1
+powershell -ExecutionPolicy Bypass -File instalar.ps1 -Versao 2.9.6
 ```
 
 ## O que o instalador faz
@@ -46,6 +50,11 @@ powershell -ExecutionPolicy Bypass -File instalar.ps1 -Versao 2.5.1
 Nunca use `curl … | bash`: baixe, confira o hash e só então rode.
 
 ## Versões
+
+A mais recente é a **2.9.6**. Todas as versões publicadas:
+
+<details>
+<summary>Ver todas as versões</summary>
 
 | versão | pacote |
 |---|---|
@@ -98,6 +107,8 @@ Nunca use `curl … | bash`: baixe, confira o hash e só então rode.
 | 2.5.2 | `guilda-2.5.2.tar.gz` |
 | 2.5.1 | `guilda-2.5.1.tar.gz` |
 | 2.5.0 | `guilda-2.5.0.tar.gz` |
+
+</details>
 
 Os hashes estão no `SHA256SUMS`, que também lista o próprio `instalar.sh` e o `instalar.ps1`.
 
